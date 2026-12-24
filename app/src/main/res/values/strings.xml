@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NebulaTouch</string>
+    <string name="accessibility_service_description">Allows NebulaTouch to dispatch user-initiated tap gestures for the touch macro test utility and configured tap points. No screen content or personal data is read or collected.</string>
+    <string name="notification_channel_name">Crosshair Overlay</string>
+    <string name="notification_channel_description">Keeps the floating crosshair overlay active while you use other apps.</string>
+    <string name="notification_title_active">Crosshair Overlay Active</string>
+    <string name="notification_text_active">Tap Stop to turn off floating crosshair</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>
